@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>寵物版 MBTI | 貓狗性格測試</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">PET PERSONALITY TEST</p>
+          <h1 id="page-title">寵物版 MBTI</h1>
+          <p class="hero-text">15 道日常觀察題，幫你讀懂家裡那位毛孩的社交、探索、情緒和生活節奏。</p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#quiz-panel">開始測試</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img class="hero-image" src="./assets/pet-hero.png" alt="胖貓和胖狗坐在溫暖明亮的家中" />
+        </div>
+      </section>
+
+      <section id="quiz-panel" class="quiz-panel" aria-live="polite">
+        <div class="quiz-topbar">
+          <div>
+            <p class="section-kicker">QUESTION</p>
+            <h2 id="question-count">第 1 題</h2>
+          </div>
+          <div class="progress-wrap" aria-label="答題進度">
+            <span id="progress-label">1 / 15</span>
+            <div class="progress-track">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="quiz-card" class="quiz-card">
+          <div class="question-head">
+            <p id="question-tag" class="question-tag">日常社交</p>
+            <span class="paw-dot" aria-hidden="true"></span>
+          </div>
+          <h3 id="question-text"></h3>
+          <p id="question-hint" class="question-hint"></p>
+          <div id="answer-list" class="answer-list"></div>
+        </div>
+
+        <div class="quiz-actions">
+          <button id="prev-button" class="secondary-button" type="button">上一題</button>
+          <button id="restart-button" class="ghost-button" type="button">重新開始</button>
+        </div>
+      </section>
+
+      <section id="result-panel" class="result-panel hidden" aria-live="polite">
+        <div class="result-header">
+          <div>
+            <p class="section-kicker">RESULT</p>
+            <h2 id="result-title"></h2>
+          </div>
+          <p id="result-subtitle"></p>
+        </div>
+        <div class="result-grid">
+          <article class="result-card result-feature">
+            <h3>性格畫像</h3>
+            <p id="result-description"></p>
+          </article>
+          <article class="result-card">
+            <h3>照顧重點</h3>
+            <ul id="care-list"></ul>
+          </article>
+          <article class="result-card">
+            <h3>適合相處的類型</h3>
+            <p id="match-description"></p>
+          </article>
+          <article class="result-card">
+            <h3>四維傾向</h3>
+            <div id="trait-bars" class="trait-bars"></div>
+          </article>
+        </div>
+        <div class="result-actions">
+          <button id="again-button" class="secondary-button" type="button">再測一次</button>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
